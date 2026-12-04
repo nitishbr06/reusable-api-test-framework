@@ -213,6 +213,22 @@ The current suite contains 40 automated test cases across 11 test modules.
 
 HTML report: `reports/api-test-report.html`
 
+## Test Execution Report
+
+The framework generates a detailed, self-contained HTML execution report using `pytest-html`.
+
+### Execution Summary
+
+![API Test Execution Summary](docs/screenshots/api-test-summary.png)
+
+### Individual Test Results
+
+![API Test Results](docs/screenshots/api-test-results.png)
+
+### Report Metadata
+
+![API Test Report Metadata](docs/screenshots/api-test-metadata.png)
+
 ## API Under Test
 
 This project uses [JSONPlaceholder](https://jsonplaceholder.typicode.com/) as its sample REST API.
