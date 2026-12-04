@@ -1,0 +1,28 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Post Response Schema",
+  "description": "Validates a JSONPlaceholder post response",
+  "type": "object",
+  "required": [
+    "userId",
+    "id",
+    "title",
+    "body"
+  ],
+  "properties": {
+    "userId": {
+      "type": "integer"
+    },
+    "id": {
+      "type": "integer"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,185 @@
+
+/* Reusable API Test Framework - HTML Report Theme */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f4f6fa;
+    color: #263247;
+}
+
+#report {
+    max-width: 1500px;
+    margin: 24px auto;
+    padding: 24px;
+}
+
+h1 {
+    color: #172554;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+h2, h3 {
+    color: #1e3a5f;
+}
+
+#environment {
+    background: #ffffff;
+    border: 1px solid #dce3ed;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 20px 0;
+}
+
+#environment td {
+    padding: 7px 12px;
+}
+
+#results-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    border: 1px solid #dce3ed;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#results-table th {
+    background: #eaf0f8;
+    color: #243b5a;
+    font-weight: 700;
+    padding: 13px;
+    text-align: left;
+}
+
+#results-table td {
+    padding: 12px 13px;
+    border-top: 1px solid #edf0f5;
+}
+
+#results-table tr:hover {
+    background: #f7f9fc;
+}
+
+.passed,
+.col-result.passed {
+    color: #137547;
+    font-weight: 700;
+}
+
+.failed,
+.col-result.failed {
+    color: #c62828;
+    font-weight: 700;
+}
+
+.skipped,
+.col-result.skipped {
+    color: #9a6700;
+    font-weight: 700;
+}
+
+button {
+    border-radius: 6px;
+    padding: 7px 12px;
+    cursor: pointer;
+}
+
+a {
+    color: #2563eb;
+}
+
+
+/* Additional report layout refinements */
+
+#report {
+    width: calc(100% - 32px);
+    box-sizing: border-box;
+}
+
+#environment {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#environment table {
+    width: 100%;
+}
+
+#environment th {
+    background: #eaf0f8;
+    color: #243b5a;
+    text-align: left;
+}
+
+#environment td,
+#environment th {
+    padding: 10px 14px;
+}
+
+#results-table {
+    width: 100%;
+    table-layout: auto;
+}
+
+#results-table td,
+#results-table th {
+    overflow-wrap: anywhere;
+}
+
+#results-table tbody tr:nth-child(even) {
+    background: #f8faff;
+}
+
+#results-table tbody tr:hover {
+    background: #edf4ff;
+}
+
+#results-table .col-result {
+    font-weight: 700;
+}
+
+#summary {
+    margin: 24px 0 16px;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid #dce3ed;
+    border-radius: 10px;
+}
+
+#summary p {
+    line-height: 1.7;
+}
+
+button {
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #243b5a;
+}
+
+button:hover {
+    background: #edf4ff;
+}
+
+@media (max-width: 768px) {
+    #report {
+        width: 100%;
+        padding: 12px;
+        margin: 0;
+    }
+
+    #results-table {
+        font-size: 12px;
+    }
+
+    #results-table td,
+    #results-table th {
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
