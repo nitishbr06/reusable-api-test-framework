@@ -258,11 +258,17 @@ The Posts resource is used to demonstrate API request construction, CRUD operati
 
 ## Important Testing Limitations
 
-JSONPlaceholder is a public fake REST API. It simulates write operations but does not persist changes.
+This framework uses **JSONPlaceholder**, a public fake REST API, as its primary API under test. Write operations (POST, PUT, PATCH and DELETE) return simulated responses and do not persist data changes.
 
-Authentication, authorization, rate-limit and request-payload validation error scenarios use mocked responses to validate framework behavior. They do not demonstrate enforcement by a real secured API server.
+The following scenarios use mocked responses to validate framework-level request handling and response processing:
 
-For production-grade integration testing, these scenarios should also be executed against a controlled API that implements authentication, authorization, request validation and rate limiting.
+- Authentication and authorization failures.
+- Rate-limit responses (HTTP 429) and retry-prevention behavior.
+- Invalid, empty and missing request-payload validation errors.
+
+These tests validate the framework's ability to handle expected API responses; they do not verify actual server-side security policies, rate limiting or payload-validation enforcement.
+
+For production-grade integration testing, these scenarios should additionally be executed against a controlled API environment that implements the corresponding server-side capabilities.
 
 ## Extending the Framework
 
