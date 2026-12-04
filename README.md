@@ -22,6 +22,7 @@ The framework is designed to make API testing maintainable, scalable and reusabl
 - Rate-limit handling with HTTP 429 and retry-prevention checks.
 - Centralized logging.
 - Self-contained HTML test reports.
+- GitHub Actions CI pipeline with automated testing across Python 3.12, 3.13 and 3.14.
 
 ## Technology Stack
 
@@ -40,27 +41,44 @@ The framework is designed to make API testing maintainable, scalable and reusabl
 ```text
 reusable-api-test-framework/
 │
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+│
 ├── clients/
+│   ├── __init__.py
 │   ├── base_client.py
 │   ├── posts_client.py
 │   └── auth_client.py
 │
 ├── config/
+│   ├── __init__.py
 │   ├── environments.py
 │   └── settings.py
+│
 ├── docs/
+│   ├── screenshots/
+│   │   ├── api-test-summary.png
+│   │   ├── api-test-results.png
+│   │   └── api-test-metadata.png
 │   ├── ARCHITECTURE.md
 │   ├── TEST_STRATEGY.md
 │   ├── TEST_CASES.md
 │   └── ADDING_NEW_ENDPOINTS.md
 │
 ├── fixtures/
+│   ├── __init__.py
 │   └── api_fixtures.py
 │
+├── reporting/
+│   └── report.css
+│
 ├── schemas/
+│   ├── __init__.py
 │   └── post_schema.json
 │
 ├── test_data/
+│   ├── __init__.py
 │   └── posts_data.py
 │
 ├── tests/
@@ -78,12 +96,15 @@ reusable-api-test-framework/
 │   └── test_utilities.py
 │
 ├── utils/
+│   ├── __init__.py
 │   ├── assertions.py
 │   ├── logger.py
 │   ├── schema_validator.py
 │   └── token_manager.py
 │
 ├── reports/
+│   └── .gitkeep
+│
 ├── .env.example
 ├── .gitignore
 ├── pytest.ini
