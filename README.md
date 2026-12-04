@@ -1,5 +1,7 @@
 # Reusable API Test Automation Framework
 
+[![API Test Framework CI](https://github.com/nitishbr06/reusable-api-test-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/nitishbr06/reusable-api-test-framework/actions/workflows/tests.yml)
+
 A modular and reusable API test automation framework built using **Python, Pytest and Requests**. This project demonstrates API automation best practices, reusable architecture, data-driven testing, response validation, authentication handling, rate-limit scenarios and HTML reporting.
 
 ## Project Overview
